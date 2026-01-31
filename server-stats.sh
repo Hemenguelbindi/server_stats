@@ -25,7 +25,7 @@ color_by_usage() {
     else
         echo -e "${RED}${value}%${RESET}"
     fi
-}
+    }
 
 # ===== CPU Usage (top only) =====
 print_cpu_usage() {
